@@ -1,4 +1,4 @@
-# 🌐 Responsive Business Website  
+`# 🌐 Responsive Business Website  
 
 <p align="center">
   🚀 A modern multi-page business website built with HTML & CSS
@@ -57,9 +57,9 @@ It includes multiple pages like:
 
 ## 🚀Live Demo  
 
-```bash
-dio
-```
+
+https://dipakpatel9726.github.io/responsive-business-website/
+
 ---
 ## 📸 Screenshots  
 
